@@ -1,0 +1,53 @@
+.categories .container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: nowrap;
+    padding: 20px;
+    gap: 20px;
+    overflow-x: auto; /* To handle overflow if there are more than 3 categories */
+}
+
+.category-card {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    min-width: 300px; /* Ensure cards maintain a minimum width */
+    flex: 0 0 auto; /* Prevents flex items from shrinking */
+}
+
+.category-card:hover {
+    transform: translateY(-10px);
+}
+
+.category-link {
+    text-decoration: none;
+    color: inherit;
+}
+
+.category-image-wrapper {
+    height: 200px;
+    overflow: hidden;
+}
+
+.category-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.category-card:hover .category-image {
+    transform: scale(1.1);
+}
+
+.category-info {
+    padding: 15px;
+    text-align: center;
+}
+
+.category-name {
+    font-size: 18px;
+    font-weight: bold;
+}

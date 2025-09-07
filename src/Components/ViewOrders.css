@@ -1,0 +1,69 @@
+/* ViewOrders.css */
+.breadcrumbs {
+    background-color: #f8f9fa;
+    padding: 15px 0;
+    margin-bottom: 20px;
+}
+
+.breadcrumb {
+    background: transparent;
+    margin: 0;
+    padding: 10px 15px;
+    list-style: none;
+}
+
+.breadcrumb li a {
+    color: #007bff;
+    text-decoration: none;
+}
+
+.breadcrumb li a:hover {
+    text-decoration: underline;
+}
+
+.orders-page {
+    padding: 40px 0;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+h2 {
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.table {
+    width: 100%;
+    margin-bottom: 1rem;
+    background-color: #fff;
+}
+
+.table-striped tbody tr:nth-of-type(odd) {
+    background-color: rgba(0, 0, 0, 0.05);
+}
+
+.table-responsive {
+    display: block;
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+}
+
+.btn-primary {
+    color: #fff;
+    background-color: #007bff;
+    border-color: #007bff;
+}
+
+.btn-primary:hover {
+    background-color: #0056b3;
+    border-color: #004085;
+}
+
+.order-count {
+    text-align: center;
+    margin-top: 20px;
+}

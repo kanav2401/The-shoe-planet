@@ -1,0 +1,123 @@
+/* Header.css */
+.header {
+    background-color: #333;
+    color: #fff;
+    padding: 10px 0;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+.header-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.welcome-message {
+    font-size: 1.2em;
+}
+
+.logo a {
+    font-size: 2em;
+    color: #fff;
+    text-decoration: none;
+}
+
+.user-actions {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.user-actions a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 1em;
+}
+
+.user-actions .btn {
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.user-actions .btn:hover {
+    background-color: #0056b3;
+}
+
+.cart {
+    cursor: pointer;
+}
+
+.cart .cart-total {
+    font-size: 1.2em;
+}
+
+.header-bottom {
+    margin-top: 10px;
+}
+
+.navbar {
+    background-color: #444;
+    border: none;
+    border-radius: 0;
+    margin-bottom: 0;
+}
+
+.navbar-toggle {
+    border-color: #fff;
+}
+
+.navbar-toggle .icon-bar {
+    background-color: #fff;
+}
+
+.navbar-collapse {
+    justify-content: space-between;
+}
+
+.navbar-nav {
+    display: flex;
+    gap: 15px;
+}
+
+.navbar-nav li a {
+    color: #fff;
+    text-decoration: none;
+    padding: 10px 15px;
+    transition: background-color 0.3s;
+}
+
+.navbar-nav li a:hover {
+    background-color: #555;
+}
+
+.navbar-form .form-group {
+    display: flex;
+    align-items: center;
+}
+
+.navbar-form .form-control {
+    border-radius: 0;
+}
+
+.navbar-form .btn {
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 0;
+    padding: 6px 12px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.navbar-form .btn:hover {
+    background-color: #0056b3;
+}

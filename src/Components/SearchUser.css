@@ -1,0 +1,74 @@
+/* Container styling for the search page */
+.search-user-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 0;
+    background-color: #f9f9f9;
+}
+
+/* Card style for the search form */
+.search-user-card {
+    background-color: #fff;
+    padding: 30px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    width: 100%;
+    max-width: 500px;
+    text-align: center;
+    font-family: 'Arial', sans-serif;
+}
+
+/* Search input field */
+.search-input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+/* Submit button */
+.search-btn {
+    background-color: hsl(130, 47%, 38%);
+    color: #fff;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+}
+
+/* Button hover effect */
+.search-btn:hover {
+    background-color: #0056b3;
+}
+
+/* Error message styling */
+.error-msg {
+    color: red;
+    font-weight: bold;
+}
+
+/* User details section */
+.user-details {
+    margin-top: 20px;
+    background-color: #f1f1f1;
+    padding: 15px;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Breadcrumbs */
+.breadcrumbs {
+    background-color: #eee;
+    padding: 10px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+.breadcrumb a {
+    color: #007bff;
+    text-decoration: none;
+}

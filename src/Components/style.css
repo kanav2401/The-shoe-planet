@@ -1,0 +1,187 @@
+/* styles.css
+
+/* Slideshow styles */
+/* .slide-container {
+    max-width: 100%;
+    margin: auto;
+    overflow: hidden;
+    position: relative;
+  }
+  
+  .slide-container .slide {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .slide-container .slide img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+  }
+  
+  /* Products styles */
+  /* .container1 {
+    padding: 20px;
+  }
+  
+  .top_brand_left {
+    margin-bottom: 30px;
+    text-align: center;
+  }
+  
+  .top_brand_left img {
+    width: 100%;
+    height: auto;
+    transition: transform 0.2s ease-in-out;
+  }
+  
+  .top_brand_left img:hover {
+    transform: scale(1.05);
+  }
+  
+  .top_brand_left p {
+    font-size: 1.1em;
+    margin-top: 10px;
+  }
+  
+  @media (min-width: 768px) {
+    .top_brand_left {
+      display: inline-block;
+      width: 30%;
+      margin: 1.66%;
+    }
+  }
+  
+  @media (max-width: 767px) {
+    .top_brand_left {
+      width: 100%;
+    }
+  } */ 
+/* styles.css */
+
+/* Breadcrumb styles */
+.breadcrumbs {
+    background-color: #f8f8f8;
+    padding: 10px 0;
+  }
+  
+  .breadcrumb1 {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  
+  .breadcrumb1 li {
+    display: inline;
+    font-size: 16px;
+  }
+  
+  .breadcrumb1 li a {
+    color: #0275d8;
+    text-decoration: none;
+  }
+  
+  .breadcrumb1 li a:hover {
+    text-decoration: underline;
+  }
+  
+  .breadcrumb1 .active {
+    color: #555;
+  }
+  
+  /* Product details styles */
+  .products {
+    padding: 20px 0;
+  }
+  
+  .agileinfo_single {
+    display: flex;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+  }
+  
+  .agileinfo_single_left,
+  .agileinfo_single_right {
+    flex: 1;
+    padding: 10px;
+  }
+  
+  .agileinfo_single_left img {
+    width: 100%;
+    height: auto;
+    border: 1px solid #ddd;
+    padding: 10px;
+    background: #fff;
+  }
+  
+  .agileinfo_single_right h2 {
+    font-size: 2em;
+    margin-bottom: 10px;
+  }
+  
+  .w3agile_description {
+    margin-top: 20px;
+  }
+  
+  .w3agile_description h4 {
+    font-size: 1.5em;
+    margin-bottom: 10px;
+  }
+  
+  .w3agile_description p {
+    font-size: 1em;
+    line-height: 1.5;
+    color: #777;
+  }
+  
+  .snipcart-thumb {
+    margin-top: 20px;
+  }
+  
+  .m-sing {
+    font-size: 1.8em;
+    color: #ff6f61;
+  }
+  
+  .m-sing span {
+    text-decoration: line-through;
+    font-size: 1.2em;
+    color: #999;
+  }
+  
+  .snipcart-details {
+    margin-top: 20px;
+  }
+  
+  .snipcart-details select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+  }
+  
+  .snipcart-details .button {
+    width: 100%;
+    padding: 10px;
+    background: #ff6f61;
+    border: none;
+    color: #fff;
+    font-size: 1.2em;
+    cursor: pointer;
+    border-radius: 4px;
+  }
+  
+  .snipcart-details .button:hover {
+    background: #e55b4f;
+  }
+  
+  @media (max-width: 768px) {
+    .agileinfo_single_left,
+    .agileinfo_single_right {
+      flex: 100%;
+      max-width: 100%;
+    }
+  }
+  
